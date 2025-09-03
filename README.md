@@ -20,18 +20,6 @@
 
 ---
 
-## 🌟 Hero Demo (replace `demo.gif` with your real demo)
-
-> Add a short looping GIF named `demo.gif` to the root of this repo and it will show here.
-
-<p align="center">
-  <a href="https://github.com/Isaac-Odeimor/Isaac-Odeimor/raw/main/demo.gif">
-    <img src="https://github.com/Isaac-Odeimor/Isaac-Odeimor/raw/main/demo.gif" alt="demo gif" style="max-width:720px; border-radius:12px; box-shadow: 0 8px 30px rgba(2,6,23,0.3);" />
-  </a>
-</p>
-
----
-
 ## 🧰 Tech & Tools
 
 <p align="center">
@@ -45,8 +33,6 @@
 * **EasyProjector (WinUI 3)** — A modern worship/presentation app (lyrics, slides, media queue). [Repository](https://github.com/Isaac-Odeimor/EasyProjector)
 * **API Starter Kit** — Node.js + Express + JWT auth + PostgreSQL (boilerplate ready for production). [Repository](https://github.com/Isaac-Odeimor/api-starter-kit)
 * **Modern Web Dashboard** — React + Tailwind + Chart.js analytics dashboard with auth and exports. [Repository](https://github.com/Isaac-Odeimor/modern-dashboard)
-
-> *If any repo link above is not yet present, it’s a placeholder you can create and push — I recommend adding small READMEs for each project with a demo GIF.*
 
 ---
 
@@ -73,45 +59,3 @@ npm install
 
 # run
 npm run dev
-```
-
-*(WinUI projects: open solution in Visual Studio 2022/2023, restore NuGet packages, run.)*
-
----
-
-## 📈 Dynamic GitHub Widgets
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Isaac-Odeimor&show_icons=true&theme=radical" alt="GitHub stats"/>
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Isaac-Odeimor&theme=radical" alt="GitHub streak"/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Isaac-Odeimor&layout=compact&theme=radical" alt="Top Languages"/>
-</p>
-
----
-
-## 💼 Hire / Collaborate
-
-If you need a freelancer who **ships products, not just code**, I’m available for small to mid-sized projects:
-
-* Short consultations: \$20–40 (1-hour technical calls)
-* Fixed-price MVPs: based on scope
-
-Contact: **[isaacodeimor83@gmail.com](mailto:isaacodeimor83@gmail.com)**
-
----
-
-## 📌 Replace These Quick (how to personalize)
-
-1. Upload `demo.gif` to the repo root to show your app demo.
-2. Update project links to real repo URLs.
-3. Replace placeholder badges or add your preferred theme to `github-readme-stats`.
-
----
-
-<p align="center">© Isaac Odeimor — Built with ❤️ • Last updated: 2025-09-03</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Isaac-Odeimor&color=blue&style=flat-square&label=Profile+Views" alt="profile views"/>
-</p>
